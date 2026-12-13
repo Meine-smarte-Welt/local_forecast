@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Lokale Wetterprognose einrichten",
-        "description": "Wähle die Sensoren deiner Wetterstation aus. Zwingend nötig sind Luftdruck und Temperatur; Windrichtung verbessert das Ergebnis deutlich.\n\nWichtig: Wähle beim Luftdruck den RELATIVEN Druck des Gateways (bereits auf Meereshöhe reduziert). Nur wenn du den absoluten Druck auswählst, setze den Schalter darunter.",
+        "description": "Wähle die Sensoren deiner Wetterstation aus. Zwingend nötig sind Luftdruck und Temperatur; Windrichtung verbessert das Ergebnis deutlich.\n\nWichtig: Wähle beim Luftdruck den RELATIVEN Druck des Gateways (bereits auf Meereshöhe reduziert). Nur wenn du den absoluten Druck auswählst, setze den Schalter darunter.\n\nGefällt dir die Integration? Abonniere den Kanal: {abo_url} · Unterstützen: {linktree_url}",
         "data": {
           "name": "Name",
           "pressure_sensor": "Luftdruck",
@@ -49,7 +49,8 @@
           "elevation": "Wird nur gebraucht, wenn der absolute Druck verwendet wird. Vorbelegt mit der Höhe aus deiner Home-Assistant-Konfiguration.",
           "solar_sensor": "Kann hier nachgetragen werden, wenn die Integration vor Version 0.3.0 eingerichtet wurde.",
           "solar_calibration": "Zeigt die Karte auch an wolkenlosen Tagen dauerhaft Bewölkung, liest dein Sensor zu niedrig: Wert unter 1 setzen. Meldet sie umgekehrt bei bedecktem Himmel „sonnig“, Wert über 1 setzen."
-        }
+        },
+        "description": "Gefällt dir die Integration? Abonniere den Kanal: {abo_url} · Unterstützen: {linktree_url}"
       }
     }
   },

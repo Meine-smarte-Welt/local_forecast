@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Set up local weather forecast",
-        "description": "Select the sensors of your weather station. Pressure and temperature are required; wind bearing noticeably improves the result.\n\nImportant: for pressure, pick the RELATIVE pressure of your gateway (already reduced to sea level). Only enable the switch below if you deliberately picked the absolute pressure.",
+        "description": "Select the sensors of your weather station. Pressure and temperature are required; wind bearing noticeably improves the result.\n\nImportant: for pressure, pick the RELATIVE pressure of your gateway (already reduced to sea level). Only enable the switch below if you deliberately picked the absolute pressure.\n\nLike this integration? Subscribe to the channel: {abo_url} · Support: {linktree_url}",
         "data": {
           "name": "Name",
           "pressure_sensor": "Air pressure",
@@ -49,7 +49,8 @@
           "elevation": "Only needed when using absolute pressure. Prefilled from your Home Assistant configuration.",
           "solar_sensor": "Can be added here if the integration was set up before version 0.3.0.",
           "solar_calibration": "If cloud cover is reported on cloudless days, your sensor reads low: set below 1. If it reports sunny under an overcast sky, set above 1."
-        }
+        },
+        "description": "Like this integration? Subscribe to the channel: {abo_url} · Support: {linktree_url}"
       }
     }
   },

@@ -5,7 +5,11 @@ from __future__ import annotations
 from typing import Final
 
 DOMAIN: Final = "local_forecast"
-VERSION: Final = "0.4.3"
+VERSION: Final = "0.4.4"
+
+# Hinweis mit Abo-Link und Linktree in Einrichtung und Optionen (Regelwerk 12, Teil 0.13).
+YOUTUBE_URL: Final = "https://www.youtube.com/@meinesmartewelt?sub_confirmation=1"
+LINKTREE_URL: Final = "https://meinesmartewelt.de/linktree"
 
 #: Lovelace-Karte
 CARD_FILENAME: Final = "local-forecast-card.js"

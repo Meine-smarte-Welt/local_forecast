@@ -16,6 +16,8 @@ from homeassistant.core import callback
 from homeassistant.helpers import selector
 
 from .const import (
+    LINKTREE_URL,
+    YOUTUBE_URL,
     CONF_ELEVATION,
     CONF_HUMIDITY_SENSOR,
     CONF_PRESSURE_IS_ABSOLUTE,
@@ -138,6 +140,10 @@ def _options_schema(
     )
 
 
+# Hinweis mit Abo-Link und Linktree; die URLs stehen nicht in den Übersetzungen.
+_HINT = {"abo_url": YOUTUBE_URL, "linktree_url": LINKTREE_URL}
+
+
 class LocalForecastConfigFlow(ConfigFlow, domain=DOMAIN):
     """Einrichtungsdialog."""
 
@@ -169,7 +175,10 @@ class LocalForecastConfigFlow(ConfigFlow, domain=DOMAIN):
                 return self.async_create_entry(title=title, data=user_input)
 
         return self.async_show_form(
-            step_id="user", data_schema=_user_schema(), errors=errors
+            step_id="user",
+            data_schema=_user_schema(),
+            errors=errors,
+            description_placeholders=_HINT,
         )
 
     @staticmethod
@@ -195,4 +204,5 @@ class LocalForecastOptionsFlow(OptionsFlowWithReload):
                 dict(self.config_entry.options),
                 float(self.hass.config.elevation or 0),
             ),
+            description_placeholders=_HINT,
         )

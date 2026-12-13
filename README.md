@@ -1,5 +1,12 @@
 # Lokale Wetterprognose
 
+[![YouTube abonnieren](https://img.shields.io/badge/YouTube-Abonnieren-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@meinesmartewelt?sub_confirmation=1)
+[![Facebook](https://img.shields.io/badge/Facebook-Folgen-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/meinesmartewelt)
+[![Instagram](https://img.shields.io/badge/Instagram-Folgen-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/meinesmartewelt)
+[![TikTok](https://img.shields.io/badge/TikTok-Folgen-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@meinesmartewelt)
+[![Blog](https://img.shields.io/badge/Blog-Lesen-3b6642)](https://meinesmartewelt.de)
+[![Unterstützen](https://img.shields.io/badge/Unterst%C3%BCtzen-Linktree-ed8c2a)](https://meinesmartewelt.de/linktree)
+
 Eine Home-Assistant-Integration, die aus den Sensoren deiner eigenen
 Wetterstation eine echte **`weather`-Entity** erzeugt — ohne Cloud, ohne
 API-Schlüssel, ohne Internetverbindung.
@@ -21,6 +28,7 @@ Automatisierungen, die auf `weather.*` reagieren.
 - [Dashboard-Karte](#dashboard-karte)
 - [Attribute](#attribute)
 - [Optionen](#optionen)
+- [Rückmeldung und Datenschutz](#rückmeldung-und-datenschutz)
 - [Bekannte Einschränkungen](#bekannte-einschränkungen)
 - [Herkunft des Verfahrens](#herkunft-des-verfahrens)
 - [Stand der Prüfung](#stand-der-prüfung)
@@ -350,6 +358,15 @@ Das Trendfenster ist der interessanteste Hebel: das Verfahren ist klassisch auf
 3 Stunden ausgelegt, bei sehr träger Wetterlage kann ein längeres Fenster
 ruhigere Ergebnisse liefern.
 
+## Rückmeldung und Datenschutz
+
+- Rückmeldungen gehen an `https://feedback.meinesmartewelt.de/`. Gesendet wird **nur nach Deinem Klick** auf „Senden“ bzw. „Absenden“.
+- Der grüne Haken sendet Projekt, Version, Funktionsschlüssel und die Home-Assistant-Version. Das Fenster zeigt vorher genau diese Angaben.
+- Rotes Kreuz, „Rückmeldung geben“ und „Wunsch vorschlagen“ öffnen die Seite in einem Fenster. **Das Popup lädt erst nach einem Klick die Seite auf feedback.meinesmartewelt.de.** Dort kannst Du Text und Bilder hinzufügen.
+- Es werden keine Namen, Entitäts-IDs, Adressen oder Protokolle automatisch mitgeschickt.
+- Ob Du zu einer Funktion schon eine Rückmeldung gegeben hast, merkt sich Home Assistant in Deinen Benutzerdaten (`frontend/user_data`, Schlüssel `local_forecast_feedback`), nur für die aktuelle Version.
+- Tickets und Hilfe: [meinesmartewelt.de/meine-tickets](https://meinesmartewelt.de/meine-tickets).
+
 ## Bekannte Einschränkungen
 
 Diese Punkte sind bewusst so und stehen hier, damit niemand sie erst im Betrieb
@@ -440,6 +457,11 @@ Ehrlich, damit klar ist, was getestet wurde und was nicht:
   Browser. Geprüft ist die erzeugte Auszeichnung, nicht ihr Aussehen.
 
 ## Versionshistorie
+
+**0.4.4** — Regelwerk-Stand: Die Karte hat ein Zahnrad mit „Einstellungen“
+(Kartenversion, „Rückmeldung geben“, „Wunsch vorschlagen“, „Meine smarte Welt“).
+Einrichtung und Optionen zeigen den Abo-Hinweis. Es gibt keine experimentellen
+Funktionen ([EXPERIMENTELL.md](EXPERIMENTELL.md)). Release-Workflow ergänzt.
 
 **0.4.3** — Karte vollständig neu geschrieben, um den Ladekreis strukturell
 auszuschließen. `customElements.define` ist jetzt gegen Doppelregistrierung
